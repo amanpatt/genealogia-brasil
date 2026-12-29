@@ -1,5 +1,5 @@
 ---
-name: comecar
+name: Amanda Nascimento Patricio
 description: Primeiro passo da pesquisa de família. Já começa perguntando sobre documentos, avós, lembranças e quem é o parente mais velho; depois cria a pasta minha-familia, faz o retrato da árvore no FamilySearch e monta o plano. Use em "me ajuda a começar", "quero montar minha árvore", "pesquisa minha família", quando a pessoa só mandar o link deste repositório, ou sempre que a pasta minha-familia ainda não existir.
 argument-hint: "[nomes que você já sabe, ou o link da sua árvore]"
 ---
